@@ -1,0 +1,86 @@
+{
+  "level": "f1f8777a60271cfd",
+  "updatedAt": "2026-12-10T17:24:16.090Z",
+  "entries": [
+    {
+      "id": "entries/f1f8777a60271cfd/1796818498216-d21498b7.json",
+      "name": "Elian",
+      "time": 4.142,
+      "score": 4020,
+      "lit": 3,
+      "total": 57,
+      "ts": 1796818498216,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818490796-cedcda40.json",
+      "name": "Elian",
+      "time": 4.3,
+      "score": 5170,
+      "lit": 3,
+      "total": 57,
+      "ts": 1796818490796,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818592219-21162662.json",
+      "name": "Elian",
+      "time": 4.842,
+      "score": 4100,
+      "lit": 2,
+      "total": 57,
+      "ts": 1796818592219,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818357885-6f83a941.json",
+      "name": "Elian",
+      "time": 5.183,
+      "score": 5420,
+      "lit": 2,
+      "total": 57,
+      "ts": 1796818357885,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818711657-f62e6ffe.json",
+      "name": "Elian",
+      "time": 5.292,
+      "score": 6620,
+      "lit": 3,
+      "total": 57,
+      "ts": 1796818711657,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818680198-81fac07d.json",
+      "name": "Elian",
+      "time": 5.392,
+      "score": 9600,
+      "lit": 3,
+      "total": 57,
+      "ts": 1796818680198,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818653036-cc510653.json",
+      "name": "Elian",
+      "time": 5.542,
+      "score": 11850,
+      "lit": 5,
+      "total": 57,
+      "ts": 1796818653036,
+      "hasGhost": true
+    },
+    {
+      "id": "entries/f1f8777a60271cfd/1796818632913-a69e12e7.json",
+      "name": "Elian",
+      "time": 6.733,
+      "score": 13520,
+      "lit": 6,
+      "total": 57,
+      "ts": 1796818632913,
+      "hasGhost": true
+    }
+  ]
+}

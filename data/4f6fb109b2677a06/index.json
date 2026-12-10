@@ -1,0 +1,26 @@
+{
+  "level": "4f6fb109b2677a06",
+  "updatedAt": "2026-12-10T17:24:16.090Z",
+  "entries": [
+    {
+      "id": "entries/4f6fb109b2677a06/1796731984568-b527678a.json",
+      "name": "Elian",
+      "time": 6.184,
+      "score": 5220,
+      "lit": 3,
+      "total": 56,
+      "ts": 1796731984568,
+      "hasGhost": false
+    },
+    {
+      "id": "entries/4f6fb109b2677a06/1796732358375-8bd5aeb2.json",
+      "name": "Elian",
+      "time": 6.199,
+      "score": 9330,
+      "lit": 4,
+      "total": 56,
+      "ts": 1796732358375,
+      "hasGhost": false
+    }
+  ]
+}
